@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0",
+  "root": "单片机知识库",
+  "vendor_root": "01-芯片厂商",
+  "vendors": [
+    {"key":"st","folder":"ST意法半导体_STM系列","aliases":["ST","STMicroelectronics","意法半导体","STM32","STM8","STM32Cube","CubeMX","CubeIDE"],"series_rules":[{"pattern":"STM32F0","series":"STM32F0"},{"pattern":"STM32F1","series":"STM32F1"},{"pattern":"STM32F2","series":"STM32F2"},{"pattern":"STM32F3","series":"STM32F3"},{"pattern":"STM32F4","series":"STM32F4"},{"pattern":"STM32F7","series":"STM32F7"},{"pattern":"STM32G0","series":"STM32G0"},{"pattern":"STM32G4","series":"STM32G4"},{"pattern":"STM32H5","series":"STM32H5"},{"pattern":"STM32H7","series":"STM32H7"},{"pattern":"STM32L0","series":"STM32L0"},{"pattern":"STM32L1","series":"STM32L1"},{"pattern":"STM32L4","series":"STM32L4"},{"pattern":"STM32L5","series":"STM32L5"},{"pattern":"STM32U0","series":"STM32U0"},{"pattern":"STM32U5","series":"STM32U5"},{"pattern":"STM32WB","series":"STM32WB"},{"pattern":"STM32WL","series":"STM32WL"},{"pattern":"STM8","series":"STM8"}]},
+    {"key":"jieli","folder":"Jieli杰理","aliases":["Jieli","JL","杰理","珠海杰理","AC63","AC69","AC70","AC79","BR30"],"series_rules":[{"pattern":"AC63","series":"AC63xx"},{"pattern":"AC69","series":"AC69xx"},{"pattern":"AC70","series":"AC70xx"},{"pattern":"AC79","series":"AC79xx"},{"pattern":"JL70","series":"JL70xx"},{"pattern":"JL71","series":"JL71xx"},{"pattern":"BR30","series":"BR30平台"}]},
+    {"key":"espressif","folder":"Espressif乐鑫","aliases":["Espressif","乐鑫","ESP32","ESP8266","ESP-IDF"],"series_rules":[{"pattern":"ESP32-S3","series":"ESP32-S3"},{"pattern":"ESP32-S2","series":"ESP32-S2"},{"pattern":"ESP32-C","series":"ESP32-C系列"},{"pattern":"ESP32-H","series":"ESP32-H系列"},{"pattern":"ESP32","series":"ESP32"},{"pattern":"ESP8266","series":"ESP8266"}]},
+    {"key":"wch","folder":"WCH沁恒","aliases":["WCH","沁恒","CH32","CH57","CH58","CH59"],"series_rules":[]},
+    {"key":"gd","folder":"GigaDevice兆易创新_GD32","aliases":["GigaDevice","兆易创新","GD32"],"series_rules":[]},
+    {"key":"nordic","folder":"Nordic_nRF","aliases":["Nordic","nRF51","nRF52","nRF53","nRF54","nRF91"],"series_rules":[]},
+    {"key":"nxp","folder":"NXP恩智浦","aliases":["NXP","恩智浦","LPC","Kinetis","i.MX RT","MCX"],"series_rules":[]},
+    {"key":"ti","folder":"TI德州仪器","aliases":["Texas Instruments","TI","德州仪器","MSP430","TM4C","CC13","CC26"],"series_rules":[]},
+    {"key":"microchip","folder":"Microchip微芯","aliases":["Microchip","微芯","PIC","AVR","SAM"],"series_rules":[]},
+    {"key":"renesas","folder":"Renesas瑞萨","aliases":["Renesas","瑞萨","RA2","RA4","RA6","RX","RL78"],"series_rules":[]},
+    {"key":"infineon","folder":"Infineon英飞凌_Cypress","aliases":["Infineon","英飞凌","Cypress","赛普拉斯","PSoC","XMC","AURIX"],"series_rules":[]},
+    {"key":"bouffalo","folder":"Bouffalo博流","aliases":["Bouffalo","博流","BL602","BL616","BL702","BL808"],"series_rules":[]},
+    {"key":"realtek","folder":"Realtek瑞昱","aliases":["Realtek","瑞昱","RTL87","Ameba"],"series_rules":[]},
+    {"key":"hc32","folder":"HDSC华大_HC32","aliases":["HDSC","华大","HC32"],"series_rules":[]},
+    {"key":"nationstech","folder":"Nationstech国民技术","aliases":["Nationstech","国民技术","N32"],"series_rules":[]},
+    {"key":"artery","folder":"Artery雅特力_AT32","aliases":["Artery","雅特力","AT32"],"series_rules":[]},
+    {"key":"mindmotion","folder":"MindMotion灵动_MM32","aliases":["MindMotion","灵动","MM32"],"series_rules":[]},
+    {"key":"silabs","folder":"SiliconLabs芯科","aliases":["Silicon Labs","SiliconLabs","芯科","EFM32","EFR32"],"series_rules":[]},
+    {"key":"raspberrypi","folder":"RaspberryPi_RP系列","aliases":["Raspberry Pi","RP2040","RP2350","Pico"],"series_rules":[]},
+    {"key":"other","folder":"其他厂商","aliases":[],"series_rules":[]}
+  ],
+  "document_types":{"datasheet":"00-芯片数据手册_Datasheet","reference_manual":"01-参考手册_ReferenceManual","errata":"02-勘误_Errata","sdk":"03-SDK与BSP","example":"04-官方例程_Examples","app_note":"05-应用笔记_AppNote","schematic":"06-原理图_PCB_硬件资料","toolchain":"07-工具链_烧录_调试","middleware":"08-协议栈_中间件_RTOS","api":"09-API_头文件_寄存器","development_note":"10-开发笔记_踩坑记录","other":"99-其他资料"},
+  "modules":["GPIO","UART","USART","SPI","I2C","I3C","ADC","DAC","PWM","TIMER","RTC","DMA","USB","CAN","LIN","ETH","SDIO","SDMMC","QSPI","FLASH","EEPROM","LCD","RGB","MIPI","BLE","Bluetooth","WiFi","Zigbee","Thread","Matter","NFC","RF","Audio","Codec","Mic","LowPower","Watchdog","Clock","Interrupt","Bootloader","OTA","Filesystem","FreeRTOS","Zephyr","LVGL","Touch","Sensor","Motor","Debug","JTAG","SWD"]
+}

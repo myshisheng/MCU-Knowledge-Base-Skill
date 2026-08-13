@@ -1,0 +1,14 @@
+node_modules/
+out/
+*.log
+*.tmp
+.DS_Store
+.env
+.env.*
+!/.env.example
+preflight.json
+analysis.json
+source-index.json
+vendor/quark-drive.cjs
+cookies.json
+credentials.json

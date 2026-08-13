@@ -1,0 +1,16 @@
+{
+  "name": "mcu-knowledge-base-skill",
+  "version": "1.0.1",
+  "private": false,
+  "description": "AI knowledge-base skill for MCU/embedded developers with chip-aware classification and fast SDK/document retrieval.",
+  "license": "MIT",
+  "author": "myshisheng",
+  "scripts": {
+    "test": "node tests/self-test.cjs",
+    "check": "bash scripts/install.sh",
+    "init:dry": "node scripts/mcu-kb-init.cjs --dry-run"
+  },
+  "engines": {
+    "node": ">=16"
+  }
+}
